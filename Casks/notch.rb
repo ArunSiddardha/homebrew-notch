@@ -1,6 +1,6 @@
 cask "notch" do
-  version "0.1.14"
-  sha256 "e1e4d48f718cd6d7a9abf941be6de9b009a1919930fa606f244deecfe58843f3"
+  version "0.1.15"
+  sha256 "4959aa94f970660f8cb1fd4b4cfc64bb32501798af581313d0ed7edb65f188f4"
 
   url "https://github.com/ArunSiddardha/notch/releases/download/v#{version}/Notch.dmg"
   name "Notch"
